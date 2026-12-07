@@ -4,15 +4,7 @@ Full-stack developer in Casablanca. I build web applications end to end (databas
 
 ## Open source
 
-Contributor to [Hestia Control Panel](https://github.com/hestiacp/hestiacp), an open-source web hosting control panel. 10+ merged pull requests, for example:
-
-- **Mail server (Exim):** no auto-replies to bounces, mailing lists or spam, per RFC 3834 ([#6109](https://github.com/hestiacp/hestiacp/pull/6109)); every `X-Spam-Status` header checked for the spam folder ([#6115](https://github.com/hestiacp/hestiacp/pull/6115))
-- **E-mails:** an optional layout around every e-mail the panel sends ([#6114](https://github.com/hestiacp/hestiacp/pull/6114)); the FTP credentials template ([#6116](https://github.com/hestiacp/hestiacp/pull/6116))
-- **Users and packages:** `U_MAIL_SSL` kept on package change and recounted ([#6108](https://github.com/hestiacp/hestiacp/pull/6108), [#6111](https://github.com/hestiacp/hestiacp/pull/6111))
-- **Installers:** `php-yaml` for ThirtyBees ([#6098](https://github.com/hestiacp/hestiacp/pull/6098)); Arabic in the WordPress quick installer ([#6100](https://github.com/hestiacp/hestiacp/pull/6100))
-- **Interface:** language names ([#6099](https://github.com/hestiacp/hestiacp/pull/6099)); cron job count in the menu ([#6110](https://github.com/hestiacp/hestiacp/pull/6110)); webmail link in the mail account settings ([#6127](https://github.com/hestiacp/hestiacp/pull/6127))
-
-[All my merged pull requests to Hestia](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+author%3Aaitbah+is%3Amerged)
+Contributor to [Hestia Control Panel](https://github.com/hestiacp/hestiacp), an open-source web hosting control panel: [10+ merged pull requests](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+author%3Aaitbah+is%3Amerged) in Bash and PHP, mostly on the mail server (Exim auto-replies per RFC 3834, spam filtering), the e-mails the panel sends and per-user quotas.
 
 ## Projects
 
