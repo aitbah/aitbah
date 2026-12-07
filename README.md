@@ -10,7 +10,7 @@ Contributor to [Hestia Control Panel](https://github.com/hestiacp/hestiacp), an 
 - **E-mails:** an optional layout around every e-mail the panel sends ([#6114](https://github.com/hestiacp/hestiacp/pull/6114)); the FTP credentials template ([#6116](https://github.com/hestiacp/hestiacp/pull/6116))
 - **Users and packages:** `U_MAIL_SSL` kept on package change and recounted ([#6108](https://github.com/hestiacp/hestiacp/pull/6108), [#6111](https://github.com/hestiacp/hestiacp/pull/6111))
 - **Installers:** `php-yaml` for ThirtyBees ([#6098](https://github.com/hestiacp/hestiacp/pull/6098)); Arabic in the WordPress quick installer ([#6100](https://github.com/hestiacp/hestiacp/pull/6100))
-- **Interface:** language names ([#6099](https://github.com/hestiacp/hestiacp/pull/6099)); cron job count in the menu ([#6110](https://github.com/hestiacp/hestiacp/pull/6110))
+- **Interface:** language names ([#6099](https://github.com/hestiacp/hestiacp/pull/6099)); cron job count in the menu ([#6110](https://github.com/hestiacp/hestiacp/pull/6110)); webmail link in the mail account settings ([#6127](https://github.com/hestiacp/hestiacp/pull/6127))
 
 [All my merged pull requests to Hestia](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+author%3Aaitbah+is%3Amerged)
 
