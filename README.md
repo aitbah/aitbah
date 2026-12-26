@@ -4,7 +4,7 @@ Full-stack developer in Casablanca. I build web applications end to end (databas
 
 ## Open source
 
-Contributor to [Hestia Control Panel](https://github.com/hestiacp/hestiacp), an open-source web hosting control panel: [10+ merged pull requests](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+author%3Aaitbah+is%3Amerged) in Bash and PHP, mostly on the mail server (Exim, spam filtering), the e-mails the panel sends, user packages and quotas, and the app installers.
+Contributor to [Hestia Control Panel](https://github.com/hestiacp/hestiacp), an open-source web hosting control panel: [20+ merged pull requests](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+author%3Aaitbah+is%3Amerged) in Bash and PHP, mostly on the mail server (Exim, spam filtering), the e-mails the panel sends, user packages and quotas, and the app installers.
 
 ## Projects
 
